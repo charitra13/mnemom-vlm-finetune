@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Environments & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Datasets, raw bill images, model weights & runs (keep in Google Drive, not Git)
+data/
+raw_img/
+runs/
+outputs/
+checkpoints/
+adapters/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.pdf
+
+# Notebooks checkpoints & OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
